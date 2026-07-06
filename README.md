@@ -1,16 +1,28 @@
-## Hi there 👋
 
-<!--
-**PythonFactoryDE/PythonFactoryDE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Kia ora and Moin👋, I'm Andreas Werner
 
-Here are some ideas to get you started:
+***IT Administrator with a passion for automating everything that can be automated.***  
+My main areas of expertise are Microsoft Active Directory, Exchange, Linux, PowerShell and Python.  
+I enjoy spending time automating repetitive tasks, simplifying processes, and exploring new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 📂 What You'll Find Here
+
+- Python scripts for everyday IT administration
+- Linux automation solutions
+- Useful tools for system administrators
+- Documentation, guides, and notes
+- Experiments with AI 
+
+---
+
+## 💡 My Philosophy
+
+- If a task needs to be performed more than twice,
+- it's worth checking whether PowerShell can do it instead.
+
+
+---
+
+## ⚡ Automate the routine. Focus on the important.
